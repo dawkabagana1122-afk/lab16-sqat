@@ -102,7 +102,9 @@ class TicketPricingTest {
         "30, true, 10, 10200",
         "12, true, 1, 6000",
         "70, true, 1, 4800",
-        "3, true, 10, 0"
+        "3, true, 10, 0",
+      "12, true, 10, 5100",
+        "70, true, 10, 4080"
     })
     @DisplayName("finalPrice: weekend, groupSize-ийн зааг ба хослол (T11, T12, T14–T19)")
     void finalPriceMatchesSpec(int age, boolean weekend, int groupSize, int expected) {
