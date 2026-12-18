@@ -1,0 +1,8 @@
+openjdk version "26.0.1" 2026-04-21
+OpenJDK Runtime Environment (build 26.0.1+8-34)
+OpenJDK 64-Bit Server VM (build 26.0.1+8-34, mixed mode, sharing)
+Apache Maven 3.10.1 (3afd8084b5629f80b97750906a719879ed4cd283)
+Maven home: /opt/homebrew/Cellar/maven/3.10.1/libexec
+Java version: 27.0.1.1, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/27.0.1.1/libexec/openjdk.jdk/Contents/Home
+Default locale: en_MN, platform encoding: UTF-8, time zone: Asia/Ulaanbaatar
+OS name: "mac os x", version: "26.7.3", arch: "aarch64", family: "mac"
